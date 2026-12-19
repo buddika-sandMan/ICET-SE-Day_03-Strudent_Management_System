@@ -1,0 +1,3 @@
+0000000000000000000000000000000000000000 71c66bf8efeb77f45e751471b0b8056eacc33f25 Buddika Abeykoon <buddikab97@outlook.com> 1797659222 +0530	commit (initial): initial commit
+71c66bf8efeb77f45e751471b0b8056eacc33f25 71c66bf8efeb77f45e751471b0b8056eacc33f25 Buddika Abeykoon <buddikab97@outlook.com> 1797659241 +0530	Branch: renamed refs/heads/master to refs/heads/main
+71c66bf8efeb77f45e751471b0b8056eacc33f25 5cc8d6d72f56765deaaa4128e1658fbbd5c28134 Buddika Abeykoon <buddikab97@outlook.com> 1797663946 +0530	commit (amend): implement the login page and logic
