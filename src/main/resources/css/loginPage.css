@@ -1,0 +1,194 @@
+
+/* ==========================================
+   MAIN BACKGROUND
+========================================== */
+
+.root {
+    -fx-background-color: linear-gradient(
+            to bottom right,
+            #0f172a,
+            #1e3a8a
+    );
+
+    -fx-font-family: "Segoe UI";
+}
+
+
+/* ==========================================
+   APPLICATION TITLE
+========================================== */
+
+.label[text="Student Managemnet System"] {
+    -fx-font-family: "Book Antiqua";
+    -fx-font-size: 29px;
+    -fx-font-weight: bold;
+    -fx-text-fill: #ffffff;
+}
+
+
+/* ==========================================
+   DEFAULT LABEL STYLING
+========================================== */
+
+.label {
+    -fx-font-family: "Segoe UI";
+    -fx-font-size: 13px;
+    -fx-text-fill: #ffffff;
+}
+
+
+/* ==========================================
+   USERNAME TEXT FIELD
+========================================== */
+
+#txtUserName {
+    -fx-background-color: #ffffff;
+    -fx-background-radius: 8px;
+
+    -fx-border-color: #cbd5e1;
+    -fx-border-radius: 8px;
+    -fx-border-width: 1px;
+
+    -fx-padding: 10px 12px;
+    -fx-font-size: 13px;
+
+    -fx-text-fill: #1e293b;
+    -fx-prompt-text-fill: #94a3b8;
+}
+
+#txtUserName:hover {
+    -fx-border-color: #93c5fd;
+}
+
+#txtUserName:focused {
+    -fx-border-color: #3b82f6;
+    -fx-border-width: 2px;
+}
+
+
+/* ==========================================
+   PASSWORD FIELD
+========================================== */
+
+#txtPwd {
+    -fx-background-color: #ffffff;
+    -fx-background-radius: 8px;
+
+    -fx-border-color: #cbd5e1;
+    -fx-border-radius: 8px;
+    -fx-border-width: 1px;
+
+    -fx-padding: 10px 12px;
+    -fx-font-size: 13px;
+
+    -fx-text-fill: #1e293b;
+    -fx-prompt-text-fill: #94a3b8;
+}
+
+#txtPwd:hover {
+    -fx-border-color: #93c5fd;
+}
+
+#txtPwd:focused {
+    -fx-border-color: #3b82f6;
+    -fx-border-width: 2px;
+}
+
+
+/* ==========================================
+   DEFAULT BUTTON STYLING
+========================================== */
+
+.button {
+    -fx-background-color: #2563eb;
+    -fx-text-fill: #ffffff;
+
+    -fx-font-family: "Segoe UI";
+    -fx-font-size: 13px;
+    -fx-font-weight: bold;
+
+    -fx-background-radius: 8px;
+    -fx-border-radius: 8px;
+
+    -fx-padding: 10px 22px;
+    -fx-cursor: hand;
+}
+
+.button:hover {
+    -fx-background-color: #1d4ed8;
+
+    -fx-effect: dropshadow(
+            gaussian,
+            rgba(0, 0, 0, 0.20),
+            6,
+            0,
+            0,
+            2
+    );
+}
+
+.button:pressed {
+    -fx-background-color: #1e40af;
+}
+
+
+/* ==========================================
+   SIGN IN BUTTON
+========================================== */
+
+#btnSignIn {
+    -fx-background-color: #2563eb;
+    -fx-text-fill: #ffffff;
+}
+
+#btnSignIn:hover {
+    -fx-background-color: #1d4ed8;
+}
+
+
+/* ==========================================
+   SIGN UP BUTTON
+========================================== */
+
+#btnSignUp {
+    -fx-background-color: #ffffff;
+    -fx-text-fill: #2563eb;
+
+    -fx-border-color: #2563eb;
+    -fx-border-width: 1px;
+    -fx-border-radius: 8px;
+}
+
+#btnSignUp:hover {
+    -fx-background-color: #eff6ff;
+}
+
+
+/* ==========================================
+   INCORRECT PASSWORD MESSAGE
+========================================== */
+
+#lblLoginPageErrorMsg {
+    -fx-text-fill: #fecaca;
+    -fx-font-family: "Segoe UI";
+    -fx-font-size: 12px;
+    -fx-font-weight: bold;
+}
+
+
+/* ==========================================
+   FORGOT PASSWORD
+========================================== */
+
+#lblForgotPwd {
+    -fx-text-fill: #93c5fd;
+    -fx-font-family: "Segoe UI";
+    -fx-font-size: 12px;
+    -fx-font-weight: bold;
+    -fx-cursor: hand;
+}
+
+#lblForgotPwd:hover {
+    -fx-text-fill: #ffffff;
+    -fx-underline: true;
+}
